@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Solar System Explorer</string>
+    <string name="choose_subject">Please choose your favorite Solar System world!</string>
+    <string name="selected_subject">Selected Solar System world</string>
+    <string name="return_to_grid">Return to Main Screen</string>
+    <string name="subject_information">%1$s\n%2$s\nYear: %3$s\n\n%4$s</string>
+    <string name="mercury">Mercury</string>
+    <string name="venus">Venus</string>
+    <string name="earth">Earth</string>
+    <string name="mars">Mars</string>
+    <string name="jupiter">Jupiter</string>
+    <string name="saturn">Saturn</string>
+    <string name="uranus">Uranus</string>
+    <string name="neptune">Neptune</string>
+    <string name="pluto">Pluto</string>
+</resources>

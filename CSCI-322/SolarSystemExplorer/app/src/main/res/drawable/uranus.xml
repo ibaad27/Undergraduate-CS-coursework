@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original simplified illustration; colors and features identify this world. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="200" android:viewportHeight="200">
+    <path android:fillColor="#9FD7DA" android:pathData="M24,100a76,76 0,1 0,152,0a76,76 0,1 0,-152,0" />
+    <group>
+        <clip-path android:pathData="M24,100a76,76 0,1 0,152,0a76,76 0,1 0,-152,0" />
+    <path android:fillColor="#BCE5E3" android:pathData="M49,20 Q89,87 74,180 L92,185 Q112,85 67,18 Z" />
+    <path android:fillColor="#86C5D0" android:pathData="M109,16 Q166,97 126,184 L145,184 Q188,85 127,15 Z" />
+    </group>
+    <path android:fillColor="#22000000" android:pathData="M100,24 C180,35 182,163 100,176 C202,176 202,24 100,24 Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#D9D8CA" android:strokeWidth="3" android:pathData="M53,7 C7,20 128,218 151,192 C187,165 80,-8 53,7 Z" />
+</vector>

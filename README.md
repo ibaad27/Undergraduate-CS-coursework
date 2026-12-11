@@ -9,10 +9,17 @@ A selected archive of undergraduate programming assignments and projects, togeth
 | Course | Topics and examples | Languages |
 |---|---|---|
 | [CSCI 241](CSCI-241/) | Classes, inheritance, operator overloading, stacks, linked lists, binary search trees and simulation | C++ |
+| [CSCI 322](CSCI-322/) | Android UI, MVC, activities and intents, SQLite, orientation and touch events | Java, XML |
 | [CSCI 340](CSCI-340/) | Algorithms, linked lists, heaps, priority queues, graphs, grid processing and parsing | C++ |
 | [CSCI 466](CSCI-466/) | Relational database schemas, SQL queries, PHP forms and database access | SQL, PHP |
 | [CSCI 480](CSCI-480/) | Linux system information, interprocess communication, CPU scheduling and thread synchronization | C++ |
 | [DataCamp course completions](Certifications/) | Python, pandas, statistics and machine learning | Python (coursework) |
+
+## Featured Android projects
+
+- [Contacts List](CSCI-322/ContactsList/): SQLite persistence, contact search and CRUD operations.
+- [Solar System Explorer](CSCI-322/SolarSystemExplorer/): activity navigation and detail screens using intents.
+- [Chessboard](CSCI-322/Chessboard/) and [Tap It](CSCI-322/TapIt/): responsive layouts and touch interaction.
 
 ## Featured systems projects
 

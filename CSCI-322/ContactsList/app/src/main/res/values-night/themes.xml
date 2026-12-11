@@ -1,0 +1,10 @@
+<resources>
+    <!-- Keep the same light Views appearance as the instructor's supplied example. -->
+    <style name="Base.Theme.ContactsList" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#3F51B5</item>
+        <item name="colorPrimaryDark">#303F9F</item>
+        <item name="colorAccent">#3F51B5</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Color App</string>
+    <string name="red_hint">Red (0-255)</string>
+    <string name="green_hint">Green (0-255)</string>
+    <string name="blue_hint">Blue (0-255)</string>
+    <string name="color_preview">Color Preview</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Addition App</string>
+    <string name="first_number_hint">First number</string>
+    <string name="second_number_hint">Second number</string>
+    <string name="result_text">Result</string>
+    <string name="add_button">ADD</string>
+</resources>

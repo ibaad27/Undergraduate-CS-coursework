@@ -1,0 +1,41 @@
+<resources>
+    <!-- UI labels and feedback for the Java/XML contacts application. -->
+    <string name="app_name">Contacts List</string>
+    <string name="add">Add</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="update_contact">Update Contact</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="first_name">First name</string>
+    <string name="last_name">Last name</string>
+    <string name="email">Email address</string>
+    <string name="phone">Phone number (10 digits)</string>
+    <string name="first_name_hint">Enter first name</string>
+    <string name="last_name_hint">Enter last name</string>
+    <string name="email_hint">name@example.com</string>
+    <string name="phone_hint">123-456-7890</string>
+    <string name="all_contacts">All contacts</string>
+    <string name="no_contacts">No contacts yet. Choose Add from the menu to create one.</string>
+    <string name="search_label">Find a contact by email</string>
+    <string name="search_hint">Start typing a saved email</string>
+    <string name="search">Search</string>
+    <string name="enter_search_email">Enter an email address to search.</string>
+    <string name="no_email_match">No contact matches that email address.</string>
+    <string name="search_found">Found:\n%1$s</string>
+    <string name="required_field">This field is required.</string>
+    <string name="invalid_email">Enter a valid email address.</string>
+    <string name="invalid_phone">Enter exactly 10 digits, including the area code.</string>
+    <string name="contact_added">Contact added.</string>
+    <string name="contact_updated">Contact updated.</string>
+    <string name="contact_deleted">Contact deleted.</string>
+    <string name="contact_missing">This contact no longer exists.</string>
+    <string name="save_failed">Could not save the contact. Please try again.</string>
+    <string name="delete_failed">Could not delete the contact. Please try again.</string>
+    <string name="update_instructions">Select a contact to edit its information.</string>
+    <string name="delete_instructions">Select a contact to delete. You will be asked to confirm.</string>
+    <string name="confirm_delete">Delete %1$s (%2$s)?</string>
+</resources>

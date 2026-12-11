@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ConstraintLayout Exercise</string>
+    <string name="galaxy_title">Samsung Galaxy S6</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="pricing">Pricing</string>
+    <string name="details">Details</string>
+</resources>

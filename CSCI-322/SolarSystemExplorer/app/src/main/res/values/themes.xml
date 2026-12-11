@@ -1,0 +1,20 @@
+<resources>
+    <style name="Base.Theme.Appname" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#245D91</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.Appname" parent="Base.Theme.Appname" />
+
+    <style name="SubjectImageButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:background">@drawable/subject_button_background</item>
+    </style>
+</resources>
